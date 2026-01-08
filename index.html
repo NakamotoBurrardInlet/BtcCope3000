@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤡 THE BITCOIN CLOWN SHOW 🤡</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/comic-sans');
+
+        body {
+            font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+            background-color: #ff00ff; /* Eye-searing Magenta */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Ctext y='50' font-size='40'%3E📉%3C/text%3E%3Ctext x='50' y='90' font-size='40'%3E🤡%3C/text%3E%3C/svg%3E");
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .chaos-header {
+            background: repeating-linear-gradient(45deg, #ff0000, #ff0000 10px, #ffff00 10px, #ffff00 20px);
+            border: 15px ridge #00ffff;
+            transform: rotate(-3deg);
+            box-shadow: 20px 20px 0px #000;
+        }
+
+        .laugh-card {
+            background: #fff;
+            color: #000;
+            border: 10px dashed #f7931a;
+            box-shadow: 15px 15px 0px #0000ff;
+            transition: transform 0.1s;
+        }
+
+        .laugh-card:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        .hopium-meter-container {
+            width: 100%;
+            height: 80px;
+            background: #000;
+            border: 5px solid #00ff00;
+            position: relative;
+        }
+
+        #hopium-fill {
+            height: 100%;
+            width: 100%;
+            background: linear-gradient(to right, #00ffff, #ff00ff, #ffff00);
+            transition: width 0.05s;
+        }
+
+        .flying-emoji {
+            position: fixed;
+            z-index: 100;
+            pointer-events: none;
+            animation: fly-out 2s forwards;
+        }
+
+        @keyframes fly-out {
+            0% { transform: scale(1) translate(0, 0); opacity: 1; }
+            100% { transform: scale(5) translate(var(--tw-x), var(--tw-y)); opacity: 0; }
+        }
+
+        .vibrate {
+            animation: vibrate-anim 0.05s infinite;
+        }
+
+        @keyframes vibrate-anim {
+            0% { transform: translate(0); }
+            25% { transform: translate(2px, -2px); }
+            50% { transform: translate(-2px, 2px); }
+            75% { transform: translate(2px, 2px); }
+            100% { transform: translate(0); }
+        }
+
+        .flash-text {
+            animation: flash-anim 0.2s infinite;
+        }
+
+        @keyframes flash-anim {
+            0% { color: #ff0000; }
+            50% { color: #ffff00; }
+            100% { color: #00ff00; }
+        }
+    </style>
+</head>
+<body class="min-h-screen p-6">
+
+    <div class="fixed top-0 left-0 w-full z-50 bg-white text-black font-black py-4 border-b-8 border-dashed border-red-600">
+        <marquee scrollamount="30">🎪 WELCOME TO THE CIRCUS! 🎪 1 BTC = 1 DEEP SIGH 🎪 YOUR WIFE IS PACKING HER BAGS! 🎪 SNOWBOARDING IS THE ONLY UP-TREND LEFT! 🎪 CRICKET BATS DON'T HAVE RED CANDLES! 🎪</marquee>
+    </div>
+
+    <div class="container mx-auto mt-24">
+        <header class="chaos-header p-12 text-center mb-20">
+            <h1 class="text-8xl font-black text-white drop-shadow-[10px_10px_0px_#000] uppercase italic">
+                THE COPEMAN 3000
+            </h1>
+            <p class="text-4xl bg-black text-yellow-400 inline-block p-4 mt-6 font-bold border-4 border-white">
+                OFFICIAL CHARITY FOR PEOPLE WHO BOUGHT THE TOP
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-20">
+            <!-- The Logic -->
+            <div class="laugh-card p-8">
+                <h2 class="text-4xl font-black underline mb-6 text-pink-600">🤡 LOGIC 101</h2>
+                <p class="text-xl font-bold mb-4">"I'm not losing money, I'm simply donating my net worth to more talented traders."</p>
+                <div class="bg-gray-100 p-4 border-4 border-black text-lg">
+                    <p>Bitcoin is like a girlfriend who doesn't exist. You spend all your money on her, you check your phone every 3 seconds, and at the end of the day, you're alone in a basement eating dry ramen. 🍜</p>
+                </div>
+            </div>
+
+            <!-- The Hopium Injector -->
+            <div class="laugh-card p-8 bg-yellow-100">
+                <h2 class="text-4xl font-black underline mb-6 text-blue-600">💉 HOPIUM INJECTOR</h2>
+                <p class="text-lg font-bold mb-4">Hold this button to pump your brain with fake confidence!</p>
+                <button onmousedown="startPump()" onmouseup="stopPump()" class="w-full bg-blue-600 text-white py-6 rounded-none text-4xl font-black hover:bg-blue-400 border-8 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] active:shadow-none active:translate-x-2 active:translate-y-2">
+                    INJECT COPE
+                </button>
+                <div class="hopium-meter-container mt-6">
+                    <div id="hopium-fill"></div>
+                </div>
+                <p id="hopium-status" class="text-center mt-4 font-black text-2xl animate-bounce">STATUS: BROKE</p>
+            </div>
+
+            <!-- The Snowboard/Cricket Pivot -->
+            <div class="laugh-card p-8 bg-green-200">
+                <h2 class="text-4xl font-black underline mb-6 text-green-800">🏃‍♂️ THE ESCAPE</h2>
+                <p class="text-xl font-bold mb-6 italic">Bitcoin crashed? Try these high-alpha real life activities:</p>
+                <div class="space-y-4">
+                    <div class="p-3 bg-white border-4 border-black flex items-center gap-4">
+                        <span class="text-4xl">🏂</span>
+                        <span class="font-bold">Snowboarding: Gravity is the only thing that drops faster than your portfolio.</span>
+                    </div>
+                    <div class="p-3 bg-white border-4 border-black flex items-center gap-4">
+                        <span class="text-4xl">🏏</span>
+                        <span class="font-bold">Cricket: At least here, a "Zero" is just a score, not your bank balance.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- The Final Cackle -->
+        <div class="bg-yellow-400 text-black p-16 border-[20px] border-double border-red-600 rounded-[100px] text-center mb-20 rotate-1">
+            <h2 class="text-7xl font-black mb-8 flash-text">📉 LIQUIDATION PARTY! 📉</h2>
+            <p class="text-3xl font-bold mb-10">Did you get a margin call? CONGRATULATIONS! You are now free from the burden of having money! You can finally sleep! (On a park bench, but still sleep!)</p>
+            
+            <div class="flex flex-wrap justify-center gap-10 mb-12">
+                <div class="text-9xl animate-spin">💸</div>
+                <div class="text-9xl animate-bounce">💩</div>
+                <div class="text-9xl animate-pulse">📉</div>
+            </div>
+
+            <button onclick="laughAttack()" class="bg-red-600 text-white text-5xl font-black px-16 py-8 border-8 border-black hover:bg-black transition-colors">
+                CLICK TO PE-HA-HA-HA
+            </button>
+        </div>
+    </div>
+
+    <footer class="bg-blue-600 text-white p-20 text-center border-t-8 border-white">
+        <h3 class="text-4xl font-black mb-4 underline">THE WORLD BITCOIN CHARITY</h3>
+        <p class="text-2xl font-bold italic">"Helping you realize it was never about the money... it was about the memes we lost along the way."</p>
+        <div class="mt-10 text-xs opacity-50">
+            Bitcoin Awareness Center is not responsible for your poor life choices, your 100x leverage addiction, or the fact that you still haven't showered. Please consult a mirror before investing.
+        </div>
+    </footer>
+
+    <script>
+        let hopiumLevel = 100;
+        let pumpInterval;
+        const fill = document.getElementById('hopium-fill');
+        const status = document.getElementById('hopium-status');
+
+        function startPump() {
+            document.body.classList.add('vibrate');
+            pumpInterval = setInterval(() => {
+                if (hopiumLevel < 100) {
+                    hopiumLevel += 5;
+                    updateHopium();
+                }
+                spawnEmoji('🚀');
+            }, 50);
+        }
+
+        function stopPump() {
+            clearInterval(pumpInterval);
+            document.body.classList.remove('vibrate');
+            const crash = setInterval(() => {
+                if (hopiumLevel > 0) {
+                    hopiumLevel -= 2;
+                    updateHopium();
+                } else {
+                    clearInterval(crash);
+                }
+            }, 30);
+        }
+
+        function updateHopium() {
+            fill.style.width = hopiumLevel + '%';
+            if (hopiumLevel > 90) {
+                status.innerText = "🚀 MOON MISSION! (DELUSIONAL) 🚀";
+                status.className = "text-center mt-4 font-black text-2xl text-blue-600 flash-text";
+            } else if (hopiumLevel > 50) {
+                status.innerText = "🤔 MAYBE IT'S NOT A SCAM? 🤔";
+                status.className = "text-center mt-4 font-black text-2xl text-orange-600";
+            } else if (hopiumLevel > 10) {
+                status.innerText = "📉 MOM PICK ME UP I'M SCARED 📉";
+                status.className = "text-center mt-4 font-black text-2xl text-red-600";
+            } else {
+                status.innerText = "STATUS: BROKE";
+                status.className = "text-center mt-4 font-black text-2xl text-gray-500 animate-bounce";
+            }
+        }
+
+        function spawnEmoji(type) {
+            const emoji = document.createElement('div');
+            emoji.innerText = type;
+            emoji.className = 'flying-emoji text-6xl';
+            emoji.style.left = Math.random() * 100 + 'vw';
+            emoji.style.top = Math.random() * 100 + 'vh';
+            
+            const x = (Math.random() - 0.5) * 1000;
+            const y = (Math.random() - 0.5) * 1000;
+            emoji.style.setProperty('--tw-x', x + 'px');
+            emoji.style.setProperty('--tw-y', y + 'px');
+            
+            document.body.appendChild(emoji);
+            setTimeout(() => emoji.remove(), 2000);
+        }
+
+        function laughAttack() {
+            const jokes = ["🤡", "📉", "💀", "💰", "🏂", "🏏", "🍗"];
+            for(let i=0; i<50; i++) {
+                setTimeout(() => {
+                    spawnEmoji(jokes[Math.floor(Math.random() * jokes.length)]);
+                }, i * 20);
+            }
+            alert("ALERT: Your bank account just laughed at you. Go play cricket!");
+        }
+
+        // Randomly insult the user's trading skills
+        setInterval(() => {
+            const insult = document.createElement('div');
+            insult.className = 'fixed bg-white border-4 border-black p-4 font-black text-black z-[200] shadow-xl';
+            insult.innerText = [
+                "BITCOIN IS DOWN! GO SNOWBOARDING!",
+                "YOU REALLY BOUGHT THAT TOP, HUH?",
+                "YOUR WALLET IS CRYING!",
+                "STOP LOOKING AT THE CANDLES!",
+                "CRICKET > CRYPTO",
+                "IS THAT A RUG I SEE?"
+            ][Math.floor(Math.random() * 6)];
+            
+            insult.style.top = Math.random() * 80 + 10 + 'vh';
+            insult.style.left = Math.random() * 80 + 10 + 'vw';
+            insult.style.transform = `rotate(${Math.random() * 40 - 20}deg)`;
+            
+            document.body.appendChild(insult);
+            setTimeout(() => insult.remove(), 2000);
+        }, 3500);
+    </script>
+</body>
+</html>
